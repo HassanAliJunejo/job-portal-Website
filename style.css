@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  min-height: 100vh;
+}
+/* ---------- Profile Corner ---------- */
+.profile-corner {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 10;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  margin-bottom: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+#searchJob {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  margin-top: 10px;
+  outline: none;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.jobs, .analyzer {
+  background: #fff;
+  color: #333;
+  border-radius: 20px;
+  padding: 20px;
+  width: 400px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.job-card {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+button {
+  background: #0072ff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+.progress {
+  width: 100%;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+  height: 20px;
+}
+
+#progressBar {
+  height: 20px;
+  width: 0%;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+.hidden {
+  display: none;
+}
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .profile-corner {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  .profile-pic {
+    width: 90px;
+    height: 90px;
+  }
+
+  .container {
+    margin-top: 0;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-pic {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-corner p {
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+}

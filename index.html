@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Portal with Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Profile Section -->
+  <div class="profile-corner">
+    <img src="your-photo.jpeg" alt="Hassan Ali Junejo" class="profile-pic" />
+    <p>Created by <strong>Hassan Ali Junejo</strong></p>
+  </div>
+
+  <header>
+    <h1>💼 Job Portal & Resume Analyzer</h1>
+    <input type="text" id="searchJob" placeholder="Search jobs..." />
+  </header>
+
+  <main>
+    <section class="jobs" id="jobList"></section>
+
+    <section class="analyzer">
+      <h2>Upload Resume to Analyze</h2>
+      <input type="file" id="resumeUpload" accept=".pdf,.doc,.docx" />
+      <button id="analyzeBtn">Analyze Resume</button>
+
+      <div class="result hidden" id="resultBox">
+        <h3>Match Score</h3>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+        <p id="scoreText"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
